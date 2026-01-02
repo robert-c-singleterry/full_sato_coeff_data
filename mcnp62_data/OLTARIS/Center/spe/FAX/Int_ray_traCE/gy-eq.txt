@@ -1,0 +1,7 @@
+Organ	Total	Unit
+Lens	6.494E+01	cGy-eq
+Skin	7.655E+01	cGy-eq
+BFO	3.066E+01	cGy-eq
+Heart	2.551E+01	cGy-eq
+CNS	2.267E+01	cGy
+CNS (Z>10)	1.000E-20	cGy

@@ -1,0 +1,245 @@
+#!/bin/csh
+###
+### Job's name
+####### 123456789012345
+#PBS -N T_SPE_DB03
+#$   -N T_SPE_DB03
+###
+### Standard Error flows into Standard Output
+#PBS -j oe
+#PBS -o db_03.log
+#$   -j yes
+#$   -o db_03.log
+#$   -cwd
+###
+### Specify the number of CPU's and Nodes
+#PBS -l select=10:ncpus=40:mpiprocs=40
+#$   -pe mpich 170
+###
+### Wall clock time in queue (Ignored for HZE/SGE)
+#PBS -l walltime=72:00:00
+###
+### Queue's name to submit to
+#PBS -q K4-standard
+#$   -q 10g
+###
+### Email on end/abort
+#PBS -m ae
+#PBS -M robert.c.singleterry@nasa.gov
+#$   -m aes
+#$   -M robert.c.singleterry@nasa.gov
+###
+### Do not restart job
+#PBS -r n
+#$   -r no
+###
+#
+set que=sge
+#
+set bc=spe
+set typ=db_03
+#set geo=slab
+#
+if ( ${que} == 'pbs' ) then
+   set my_mpiexec=mpiexec
+   set my_gnuplot=gnuplot
+   if ( $?prompt ) then
+      setenv PBS_DIR $PWD
+      echo "Home directory is ${PBS_DIR}"
+      echo "Running interactivetly"
+   else
+      setenv PBS_DIR $PBS_O_WORKDIR
+      echo "Home directory is ${PBS_DIR}"
+      echo "Running on host `hostname` echo Time is `date` echo Directory is `pwd`"
+      echo "This job runs on the following processors: "
+      echo `cat $PBS_NODEFILE` 
+      setenv NPROCS `wc -l < $PBS_NODEFILE` 
+      echo This job has allocated $NPROCS cpus 
+   endif
+#
+#   setenv PBS_O_WORKDIR /hpnobackup1/rsinglet/coeff/${geo}/${bc}
+#   setenv PBS_A_WORKDIR /hpnobackup1/rsinglet/coeff/${geo}
+#   setenv PBS_B_WORKDIR /hpnobackup1/rsinglet/coeff
+   if ( !(-e $PBS_O_WORKDIR) ) then
+      if ( !(-e $PBS_A_WORKDIR) ) then
+	 if ( !(-e $PBS_B_WORKDIR) ) then
+	    mkdir $PBS_B_WORKDIR
+	 endif
+	 mkdir $PBS_A_WORKDIR
+      endif
+      mkdir $PBS_O_WORKDIR
+   endif
+   chdir $PBS_O_WORKDIR
+   set PBS_PROG=../../../../..
+else
+   set my_mpiexec=mpirun
+   set my_gnuplot=gnuplot
+   set PBS_DIR=.
+   set PBS_PROG=../../../../..
+endif
+#
+#########################
+#
+if ( ${1} != 'no'  &&  ${1} != 'plot'  &&  !($?prompt) ) then
+#
+    if ( ${que} == 'pbs' ) then
+	source /usr/local/pkgs/modules/init/tcsh
+	module purge
+	module add gcc_7.2.0
+	module add mpi-intel_2018.5.274
+	module add     intel_2018.5.274
+	module list
+	set my_mcnp=i18.0.5_patch_mcnp_62.mpi
+    else
+	MCNP618_COMPILER
+	set my_mcnp=i18.0.5_patch_mcnp_62.mpi
+	setenv I_MPI_FABRICS shm:tcp
+	source /users0/rsinglet/enscript_commands/orphan_jobs.csh rsinglet kill ${PE_HOSTFILE}
+    endif
+#
+    if ( ${que} == 'pbs' ) then
+	rm ${typ}i
+	cp ${PBS_DIR}/${typ}i       ${typ}i
+	rm SOURCE.mcnp
+	cp ${PBS_DIR}/SOURCE.mcnp   SOURCE.mcnp
+	rm PHYS.mcnp
+	cp ${PBS_DIR}/PHYS.mcnp     PHYS.mcnp
+    endif
+#
+    rm ${typ}.?
+#    rm fort*
+#    rm excel*.txt excel*.dat
+#
+    time ${my_mpiexec} ${my_mcnp} inp=${typ}i nam=${typ}.
+#
+    if ( ${que} == 'pbs' ) then
+	cp ${typ}.o ${PBS_DIR}
+	cp ${typ}.m ${PBS_DIR}
+    endif
+#
+endif
+#
+#########################
+#
+if ( $1 == 'plot' ) then
+    goto plot
+endif
+#
+#########################
+#
+if ( -e ${typ}.m ) then
+#
+#########################
+#
+    if ( ${que} == 'pbs' ) then
+	module purge
+	module add gcc_7.2.0
+	module add mpi-intel_2019.4.243
+	module add     intel_2019.4.243
+	module list
+    else
+	INTEL_COMPILER
+    endif
+#
+#########################
+#
+#    ln -s /data/raadtool_Static_Data/isotopes59.dat isotopes.dat
+#
+#########################
+#
+#    rm excel_*.dat
+#    rm excel_*.txt
+#
+#    set sou_num=`cat ${PBS_DIR}/source_check.pbs ${PBS_DIR}/F4.pbs | grep excel | wc --lines`
+#    cat ${PBS_DIR}/source_check.pbs ${PBS_DIR}/F4.pbs | ~/progs/excel_e_c ${sou_num} ${typ}.m 
+#
+#    if ( ${que} == 'pbs' ) then
+#	cp excel*.dat ${PBS_DIR}
+#	cp excel*.txt ${PBS_DIR}
+#    endif
+#
+##############################
+#
+#    rm isotopes.dat
+#
+##############################
+#
+    rm ${typ}.E
+    ${PBS_PROG}/mctal2E/build-intel/mctal2E ${PBS_PROG}/coeff_data/    ${typ}.m > ${typ}.E
+#
+    rm ${typ}.GyE
+    ${PBS_PROG}/mctal2GyE/build-intel/mctal2GyE ${PBS_PROG}/coeff_data/ ${typ}.m > ${typ}.GyE
+#
+##############################
+#
+endif
+exit
+#
+##############################
+#
+plot:
+#
+#########################
+#
+if ( ${que} == 'pbs' ) then
+    cp ${PBS_DIR}/OLTARIS_flu.txt .
+endif
+#
+#########################
+#
+echo 'Plotting Source Check'
+#
+if ( ${bc} == 'spe' ) then
+#
+    rm source.gnu
+    cat > source.gnu << EOF
+set terminal postscript color
+set output 'source.ps'
+set logscale xy
+set xlabel 'Energy (MeV)'
+set ylabel 'Source FLux (particles/cm^2-MeV)'
+set title 'Source Proton Flux'
+plot \
+  'OLTARIS_flu.txt'  u 3:4    t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_h.dat'   u 2:5:6  notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_h.dat'   u 1:5    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+EOF
+#
+else if ( ${bc} == 'gcr'  ||  ${bc} == 'gcr00' ) then
+#
+    rm source.gnu
+    cat > source.gnu << EOF
+set terminal postscript color
+set output 'source.ps'
+set logscale xy
+set xlabel 'Energy (MeV)'
+set ylabel 'Source FLux (particles/cm^2-MeV)'
+set title 'Source Proton Flux'
+plot \
+  'OLTARIS_flu.txt'  u 3:4    t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_h.dat'   u 2:5:6  notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_h.dat'   u 1:5    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+EOF
+#
+endif
+#
+rm source.ps
+${my_gnuplot} source.gnu
+rm source.pdf
+ps2pdf source.ps
+rm source.ps
+if ( ${que} == 'pbs' ) then
+    cp source.pdf ${PBS_DIR}
+endif
+#
+#########################
+#
+exit:
+#
+if ( ${que} == 'pbs' ) then
+   if ( $?prompt ) then
+      chdir ${PBS_DIR}
+   endif
+endif
+#
+exit

@@ -1,0 +1,15 @@
+ Physical Distances for the Sphere
+Origin  0.0000000E+00  0.0000000E+00  0.0000000E+00
+Layer           Density         Unit  Thickness       Unit  Thickness       Unit  Radius          Unit
+        Habitat  0.0000000E+00 g/cm^3  0.0000000E+00 g/cm^2  0.0000000E+00      m  4.0000000E+00      m
+       aluminum  2.7000000E+00 g/cm^3  1.0000000E+01 g/cm^2  3.7037037E-02      m  4.0370370E+00      m
+ 
+ Exact Mass for the Sphere
+        Habitat  2.6808257E+02 m^3  0.0000000E+00 kg
+       aluminum  7.5159022E+00 m^3  2.0292936E+04 kg
+          Total  7.5159022E+00 m^3  2.0292936E+04 kg
+ 
+ OLTARIS Mass for the Sphere
+        Habitat  2.6808257E+02 m^3  0.0000000E+00 kg      0.0000000 %      0.0000000 %
+       aluminum  7.5159022E+00 m^3  2.0292936E+04 kg      0.0000000 %      0.0000000 %
+          Total  7.5159022E+00 m^3  2.0292936E+04 kg      0.0000000 %      0.0000000 %

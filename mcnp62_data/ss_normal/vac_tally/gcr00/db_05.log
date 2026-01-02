@@ -1,0 +1,3499 @@
+-catch_rsh /opt/gridengine/default/spool/compute-3-8/active_jobs/1887576.1/pe_hostfile
+compute-3-8
+compute-3-15
+compute-3-15
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-3-12
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-30
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-29
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-18
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+compute-2-23
+Intel(R) Parallel Studio XE 2018 Update 4 for Linux*
+Copyright (C) 2009-2018 Intel Corporation. All rights reserved.
+Using SGE job hosts in /opt/gridengine/default/spool/compute-3-8/active_jobs/1887576.1/pe_hostfile
+Killing on compute-3-8 for loop 1
+rm: cannot remove ‘out.out’: No such file or directory
+0 processes were killed/echoed
+Finished processing for compute-3-8
+ 
+Killing on compute-3-15 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-3-15
+ 
+Killing on compute-3-12 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-3-12
+ 
+Killing on compute-2-30 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-2-30
+ 
+Killing on compute-2-31 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-2-31
+ 
+Killing on compute-2-29 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-2-29
+ 
+Killing on compute-2-18 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-2-18
+ 
+Killing on compute-2-23 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-2-23
+ 
+ mcnp     ver=6.mpi, ld=02/26/19  02/20/20 14:38:42                   
+          Code Name & Version = MCNP_6.20, 6.2.0
+          Copyright LANS/LANL/DOE - see output file
+  
+     _/      _/        _/_/_/       _/      _/       _/_/_/         _/_/_/ 
+    _/_/  _/_/      _/             _/_/    _/       _/    _/     _/        
+   _/  _/  _/      _/             _/  _/  _/       _/_/_/       _/_/_/     
+  _/      _/      _/             _/    _/_/       _/           _/    _/    
+ _/      _/        _/_/_/       _/      _/       _/             _/_/       
+  
+  comment.  Physics models enabled.
+ m2     01001  6.26123E-01                                            
+  warning.  material        2 is not used in the problem.
+ m2:n 01001 06000 07014 08016                                         
+  warning.  material        2 is not used in the problem.
+ phys:e  1.0000000e+005        $ e-                                   
+  comment.  electron emax > top of valid condensed history tables.
+  comment.  photonuclear turned off. photons not on mode card.
+ comment. using random number generator  1, initial seed = 19073486328125      
+ 
+  comment.  total nubar used if fissionable isotopes are present.
+  comment.  proton   importances have been set equal to 1.
+  comment.  deuteron importances have been set equal to 1.
+  comment.  triton   importances have been set equal to 1.
+  comment.  helion   importances have been set equal to 1.
+  comment.  alpha    importances have been set equal to 1.
+  comment.  heavyion importances have been set equal to 1.
+  warning.     1 energy bins of tally      901 are below energy cutoff.
+  warning.     1 energy bins of tally      911 are below energy cutoff.
+  warning.     1 energy bins of tally      921 are below energy cutoff.
+  warning.  use models for the following missing data tables:
+  13027.  o
+  13027.  r
+  13027.  s
+  13027.  a
+ imcn   is done
+
+  warning.  proton minimum energy =  1.00000E-02 is below table  13027.70h
+  warning.   Maximum energy > 1 TeV/nucleon, par = n.
+  warning.   Maximum energy > 1 TeV/nucleon, par = h.
+  warning.   Maximum energy > 1 TeV/nucleon, par = d.
+  warning.   Maximum energy > 1 TeV/nucleon, par = t.
+  warning.   Maximum energy > 1 TeV/nucleon, par = s.
+  warning.   Maximum energy > 1 TeV/nucleon, par = a.
+
+ ctm =        0.00   nrn =                 0
+ dump    1 on file db_05.r   nps =           0   coll =                0
+ xact   is done
+
+ cp0 =   0.03
+ master starting     169 MPI slave tasks with       1 threads each  02/20/20 14:38:43 
+ master broadcasting static commons...
+ master broadcasting dynamic commons...
+ master broadcasting cross section data...
+ master completed initialization broadcasts.
+ master set rendezvous nps =     5000000,  work chunks =   169    02/20/20 14:38:43 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  warning.  Energy gain/loss entries in this table normalized by 1
+  warning.  Energy gain/loss entries in this table normalized by 1
+  warning.  Energy gain/loss entries in this table normalized by 1
+  warning.  Energy gain/loss entries in this table normalized by 1
+  warning.   random number stride   152917 exceeded  1726925 times.
+  warning.  tally       44 tfc bin did not pass  1 of 10 statistical checks.
+  warning.  tally       64 tfc bin did not pass  1 of 10 statistical checks.
+ additional error messages on file db_05.o
+
+ ctm =    13183.44   nrn =     2288980343731
+ dump    2 on file db_05.r   nps =     5000000   coll =      88561845526
+ master set rendezvous nps =    10000000,  work chunks =   169    02/20/20 16:07:48 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =    26348.14   nrn =     4579091320975
+ dump    3 on file db_05.r   nps =    10000000   coll =     177199496462
+ master set rendezvous nps =    15000000,  work chunks =   169    02/20/20 17:39:02 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =    39521.11   nrn =     6868829702587
+ dump    4 on file db_05.r   nps =    15000000   coll =     265867118548
+ master set rendezvous nps =    20000000,  work chunks =   169    02/20/20 19:07:19 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =    52645.12   nrn =     9153773918807
+ dump    5 on file db_05.r   nps =    20000000   coll =     354376669914
+ master set rendezvous nps =    25000000,  work chunks =   169    02/20/20 20:36:26 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+
+ ctm =    65798.64   nrn =    11441291789055
+ dump    6 on file db_05.r   nps =    25000000   coll =     442971335123
+ master set rendezvous nps =    30000000,  work chunks =   169    02/20/20 22:04:21 
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =    78907.01   nrn =    13724242086138
+ dump    7 on file db_05.r   nps =    30000000   coll =     531394407738
+ master set rendezvous nps =    35000000,  work chunks =   169    02/20/20 23:32:56 
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =    92045.02   nrn =    16010995962670
+ dump    8 on file db_05.r   nps =    35000000   coll =     619989797177
+ master set rendezvous nps =    40000000,  work chunks =   169    02/21/20 01:00:10 
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =   105194.31   nrn =    18305244215726
+ dump    9 on file db_05.r   nps =    40000000   coll =     708558475778
+ master set rendezvous nps =    45000000,  work chunks =   169    02/21/20 02:37:15 
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+
+ ctm =   118327.56   nrn =    20590221937878
+ dump   10 on file db_05.r   nps =    45000000   coll =     797052724443
+ master set rendezvous nps =    50000000,  work chunks =   169    02/21/20 04:04:59 
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+      run terminated when    50000000  particle histories were done.
+
+ =====>       3.35 M histories/hr    (based on wall-clock time in mcrun)
+
+
+
+ ctm =   131490.95   nrn =    22880416332435
+ dump   11 on file db_05.r   nps =    50000000   coll =     885733233695
+ tally data written to file db_05.m
+ mcrun  is done
+
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+8.899u 10.420s 14:56:00.54 0.0%	0+0k 0+12928io 0pf+0w
+Intel(R) Parallel Studio XE 2019 Update 4 for Linux*
+Copyright (C) 2009-2019 Intel Corporation. All rights reserved.
+rm: cannot remove ‘db_05.E’: No such file or directory

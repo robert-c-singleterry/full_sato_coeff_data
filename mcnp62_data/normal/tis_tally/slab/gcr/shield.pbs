@@ -1,0 +1,406 @@
+#!/bin/csh
+###
+### Job's name
+####### 123456789012345
+#PBS -N T_GCR_SLB_SHIELD
+#$   -N T_GCR_SLB_SHIELD
+###
+### Standard Error flows into Standard Output
+#PBS -j oe
+#PBS -o shield.log
+#$   -j yes
+#$   -o shield.log
+#$   -cwd
+###
+### Specify the number of CPU's and Nodes
+#PBS -l select=10:ncpus=40:mpiprocs=40
+#$   -pe mpich 170
+###
+### Wall clock time in queue (Ignored for HZE/SGE)
+#PBS -l walltime=72:00:00
+###
+### Queue's name to submit to
+#PBS -q K4-standard
+#$   -q 10g
+###
+### Email on end/abort
+#PBS -m ae
+#PBS -M robert.c.singleterry@nasa.gov
+#$   -m aes
+#$   -M robert.c.singleterry@nasa.gov
+###
+### Do not restart job
+#PBS -r n
+#$   -r no
+###
+#
+set que=sge
+#
+set bc=gcr
+set typ=shield
+set geo=slab
+#
+if ( ${que} == 'pbs' ) then
+   set my_mpiexec=mpiexec
+   set my_gnuplot=gnuplot
+   if ( $?prompt ) then
+      setenv PBS_DIR $PWD
+      echo "Home directory is ${PBS_DIR}"
+      echo "Running interactivetly"
+   else
+      setenv PBS_DIR $PBS_O_WORKDIR
+      echo "Home directory is ${PBS_DIR}"
+      echo "Running on host `hostname` echo Time is `date` echo Directory is `pwd`"
+      echo "This job runs on the following processors: "
+      echo `cat $PBS_NODEFILE` 
+      setenv NPROCS `wc -l < $PBS_NODEFILE` 
+      echo This job has allocated $NPROCS cpus 
+   endif
+#
+   setenv PBS_O_WORKDIR /hpnobackup1/rsinglet/coeff/${geo}/${bc}
+   setenv PBS_A_WORKDIR /hpnobackup1/rsinglet/coeff/${geo}
+   setenv PBS_B_WORKDIR /hpnobackup1/rsinglet/coeff
+   if ( !(-e $PBS_O_WORKDIR) ) then
+      if ( !(-e $PBS_A_WORKDIR) ) then
+	 if ( !(-e $PBS_B_WORKDIR) ) then
+	    mkdir $PBS_B_WORKDIR
+	 endif
+	 mkdir $PBS_A_WORKDIR
+      endif
+      mkdir $PBS_O_WORKDIR
+   endif
+   chdir $PBS_O_WORKDIR
+   set PBS_PROG=../../../../../..
+else
+   set my_mpiexec=mpirun
+   set my_gnuplot=gnuplot
+   set PBS_DIR=.
+   set PBS_PROG=../../../../../..
+endif
+#
+#########################
+#
+if ( ${1} != 'no'  &&  ${1} != 'plot'  &&  !($?prompt) ) then
+#
+    if ( ${que} == 'pbs' ) then
+	source /usr/local/pkgs/modules/init/tcsh
+	module purge
+	module add gcc_7.2.0
+	module add mpi-intel_2018.5.274
+	module add     intel_2018.5.274
+	module list
+	set my_mcnp=i18.0.5_patch_mcnp_62.mpi
+    else
+	MCNP618_COMPILER
+	set my_mcnp=i18.0.5_patch_mcnp_62.mpi
+	setenv I_MPI_FABRICS shm:tcp
+	source /users0/rsinglet/enscript_commands/orphan_jobs.csh rsinglet kill ${PE_HOSTFILE}
+    endif
+#
+    if ( ${que} == 'pbs' ) then
+	rm ${typ}i
+	cp ${PBS_DIR}/${typ}i       ${typ}i
+	rm SOURCE.mcnp
+	cp ${PBS_DIR}/SOURCE.mcnp   SOURCE.mcnp
+	rm PHYS.mcnp
+	cp ${PBS_DIR}/PHYS.mcnp     PHYS.mcnp
+    endif
+#
+    rm ${typ}.?
+    rm fort*
+    rm excel*.txt excel*.dat
+#
+    time ${my_mpiexec} ${my_mcnp} inp=${typ}i nam=${typ}.
+#
+    if ( ${que} == 'pbs' ) then
+	cp ${typ}.o ${PBS_DIR}
+	cp ${typ}.m ${PBS_DIR}
+    endif
+#
+endif
+#
+#########################
+#
+if ( $1 == 'plot' ) then
+    goto plot
+endif
+#
+#########################
+#
+if ( -e ${typ}.m ) then
+#
+#########################
+#
+    if ( ${que} == 'pbs' ) then
+	module purge
+	module add gcc_7.2.0
+	module add mpi-intel_2019.4.243
+	module add     intel_2019.4.243
+	module list
+    else
+	INTEL_COMPILER
+    endif
+#
+#########################
+#
+    ln -s /data/raadtool_Static_Data/isotopes59.dat isotopes.dat
+#
+#########################
+#
+    rm excel_*.dat
+    rm excel_*.txt
+#
+    set sou_num=`cat ${PBS_DIR}/source_check.pbs ${PBS_DIR}/F4.pbs | grep excel | wc --lines`
+    cat ${PBS_DIR}/source_check.pbs ${PBS_DIR}/F4.pbs | ~/progs/excel_e_c ${sou_num} ${typ}.m 
+#
+    if ( ${que} == 'pbs' ) then
+	cp excel*.dat ${PBS_DIR}
+	cp excel*.txt ${PBS_DIR}
+    endif
+#
+##############################
+#
+    rm isotopes.dat
+#
+##############################
+#
+    rm shield.E
+    ${PBS_PROG}/mctal2E/build-intel/mctal2E ${PBS_PROG}/coeff_data/    shield.m > shield.E
+#
+    rm shield.GyE
+    ${PBS_PROG}/mctal2GyE/build-intel/mctal2GyE ${PBS_PROG}/coeff_data/ shield.m > shield.GyE
+#
+##############################
+#
+endif
+#
+##############################
+#
+plot:
+#
+#########################
+#
+if ( ${que} == 'pbs' ) then
+    cp ${PBS_DIR}/OLTARIS_flu.txt .
+endif
+#
+#########################
+#
+echo 'Plotting Source Check'
+#
+if ( ${bc} == 'spe' ) then
+#
+    rm source.gnu
+    cat > source.gnu << EOF
+set terminal postscript color
+set output 'source.ps'
+set logscale xy
+set xlabel 'Energy (MeV)'
+set ylabel 'Source FLux (particles/cm^2-MeV)'
+set title 'Source Proton Flux'
+plot \
+  'OLTARIS_flu.txt'  u 3:4    t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_h.dat'   u 2:5:6  notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_h.dat'   u 1:5    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+EOF
+#
+else if ( ${bc} == 'gcr'  ||  ${bc} == 'gcr00' ) then
+#
+    rm source.gnu
+    cat > source.gnu << EOF
+set terminal postscript color
+set output 'source.ps'
+set logscale xy
+set xlabel 'Energy (MeV)'
+set ylabel 'Source FLux (particles/cm^2-MeV)'
+set title 'Source Proton Flux'
+plot \
+  'OLTARIS_flu.txt'  u 3:4    t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_h.dat'   u 2:5:6  notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_h.dat'   u 1:5    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Alpha Flux'
+plot \
+  'OLTARIS_flu.txt'  u 11:12  t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_a.dat'   u 2:5:6  notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_a.dat'   u 1:5    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Li-07 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 15:16   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:33:34 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:33    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Be-09 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 19:20   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:41:42 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:41    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source B-11 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 23:24   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:49:50 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:49    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source C-12 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 25:26   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:53:54 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:53    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source N-14 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 29:30   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:61:62 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:61    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source O-16 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 33:34   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:69:70 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:69    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source F-19 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 39:40   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:81:82 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:81    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Ne-20 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 41:42   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:85:86 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:85    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Na-23 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 47:48   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:97:98 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:97    t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Mg-24 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 49:50     t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:101:102 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:101     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Al-27 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 55:56     t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:113:114 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:113     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Si-28 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 57:58     t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:117:118 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:117     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source P-29 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 59:60     t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:121:122 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:121     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source S-32 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 65:66     t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:133:134 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:133     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Cl-35 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 71:72     t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:141:142 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:141     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Ar-38 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 77:78     t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:153:154 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:153     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source K-39 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 79:80     t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:161:162 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:161     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Ca-40 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 81:82     t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:165:166 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:165     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Sc-43 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 87:88     t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:177:178 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:177     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Ti-47 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 95:96     t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:193:194 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:193     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source V-49 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 99:100    t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:201:202 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:201     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Cr-52 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 105:106   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:213:214 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:213     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Mn-54 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 109:110   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:221:222 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:221     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Fe-56 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 113:114   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:229:230 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:229     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Co-57 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 115:116   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:233:234 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:233     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+#
+set title 'Source Ni-58 Flux'
+plot \
+  'OLTARIS_flu.txt'   u 117:118   t 'OLTARIS'  w l        lt 1 lw 5 lc rgb "red"   , \
+  'excel_sc_hi.dat'   u 2:237:238 notitle      w errorbar lt 1 lw 1 lc rgb "black" , \
+  'excel_sc_hi.dat'   u 1:237     t 'MCNP'     w fsteps   lt 1 lw 3 lc rgb "black"
+EOF
+#
+endif
+#
+rm source.ps
+${my_gnuplot} source.gnu
+rm source.pdf
+ps2pdf source.ps
+rm source.ps
+if ( ${que} == 'pbs' ) then
+    cp source.pdf ${PBS_DIR}
+endif
+#
+#########################
+#
+exit:
+#
+if ( ${que} == 'pbs' ) then
+   if ( $?prompt ) then
+      chdir ${PBS_DIR}
+   endif
+endif
+#
+exit

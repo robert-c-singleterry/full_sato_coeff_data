@@ -1,0 +1,15 @@
+Reading tally base:      5000
+ 
+GyE - Male   : BFO       3.0727392E-01 +/-  1.4920200E-02 cGyE
+GyE - Male   : Skin      2.7386775E-01 +/-  1.3218382E-02 cGyE
+GyE - Male   : Lens      0.0000000E+00 +/-  0.0000000E+00 cGyE
+GyE - Male   : Heart     3.0891764E-01 +/-  1.5083145E-02 cGyE
+GyE - Male   : CNS       1.5147238E-01 +/-  8.9210667E-03 cGy 
+GyE - Male   : CNS-Z>10  4.0795993E-03 +/-  3.8583385E-04 cGy 
+ 
+GyE - Female : BFO       3.0727392E-01 +/-  1.4920200E-02 cGyE
+GyE - Female : Skin      2.7386775E-01 +/-  1.3218382E-02 cGyE
+GyE - Female : Lens      0.0000000E+00 +/-  0.0000000E+00 cGyE
+GyE - Female : Heart     3.0891764E-01 +/-  1.5083145E-02 cGyE
+GyE - Female : CNS       1.5147238E-01 +/-  8.9210667E-03 cGy 
+GyE - Female : CNS-Z>10  4.0795993E-03 +/-  3.8583385E-04 cGy 

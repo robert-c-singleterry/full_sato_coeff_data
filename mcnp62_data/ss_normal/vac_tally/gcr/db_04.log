@@ -1,0 +1,3535 @@
+-catch_rsh /opt/gridengine/default/spool/compute-2-25/active_jobs/1887568.1/pe_hostfile
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-2-25
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-3-18
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-26
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-2-14
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-11
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-3-0
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-31
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+compute-2-13
+Intel(R) Parallel Studio XE 2018 Update 4 for Linux*
+Copyright (C) 2009-2018 Intel Corporation. All rights reserved.
+Using SGE job hosts in /opt/gridengine/default/spool/compute-2-25/active_jobs/1887568.1/pe_hostfile
+Killing on compute-2-25 for loop 1
+rm: cannot remove ‘out.out’: No such file or directory
+0 processes were killed/echoed
+Finished processing for compute-2-25
+ 
+Killing on compute-3-18 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-3-18
+ 
+Killing on compute-2-26 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-2-26
+ 
+Killing on compute-2-14 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-2-14
+ 
+Killing on compute-3-11 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-3-11
+ 
+Killing on compute-3-0 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-3-0
+ 
+Killing on compute-2-31 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-2-31
+ 
+Killing on compute-2-13 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-2-13
+ 
+ mcnp     ver=6.mpi, ld=02/26/19  02/19/20 15:58:52                   
+          Code Name & Version = MCNP_6.20, 6.2.0
+          Copyright LANS/LANL/DOE - see output file
+  
+     _/      _/        _/_/_/       _/      _/       _/_/_/         _/_/_/ 
+    _/_/  _/_/      _/             _/_/    _/       _/    _/     _/        
+   _/  _/  _/      _/             _/  _/  _/       _/_/_/       _/_/_/     
+  _/      _/      _/             _/    _/_/       _/           _/    _/    
+ _/      _/        _/_/_/       _/      _/       _/             _/_/       
+  
+  comment.  Physics models enabled.
+ m2     01001  6.26123E-01                                            
+  warning.  material        2 is not used in the problem.
+ m2:n 01001 06000 07014 08016                                         
+  warning.  material        2 is not used in the problem.
+ phys:e  1.0000000e+005        $ e-                                   
+  comment.  electron emax > top of valid condensed history tables.
+  comment.  photonuclear turned off. photons not on mode card.
+ comment. using random number generator  1, initial seed = 19073486328125      
+ 
+  comment.  total nubar used if fissionable isotopes are present.
+  comment.  proton   importances have been set equal to 1.
+  comment.  deuteron importances have been set equal to 1.
+  comment.  triton   importances have been set equal to 1.
+  comment.  helion   importances have been set equal to 1.
+  comment.  alpha    importances have been set equal to 1.
+  comment.  heavyion importances have been set equal to 1.
+  warning.     1 energy bins of tally      901 are below energy cutoff.
+  warning.     1 energy bins of tally      911 are below energy cutoff.
+  warning.     1 energy bins of tally      921 are below energy cutoff.
+  warning.  use models for the following missing data tables:
+  13027.  o
+  13027.  r
+  13027.  s
+  13027.  a
+ imcn   is done
+
+  warning.  proton minimum energy =  1.00000E-02 is below table  13027.70h
+  warning.   Maximum energy > 1 TeV/nucleon, par = n.
+  warning.   Maximum energy > 1 TeV/nucleon, par = h.
+  warning.   Maximum energy > 1 TeV/nucleon, par = d.
+  warning.   Maximum energy > 1 TeV/nucleon, par = t.
+  warning.   Maximum energy > 1 TeV/nucleon, par = s.
+  warning.   Maximum energy > 1 TeV/nucleon, par = a.
+
+ ctm =        0.00   nrn =                 0
+ dump    1 on file db_04.r   nps =           0   coll =                0
+ xact   is done
+
+ cp0 =   0.08
+ master starting     169 MPI slave tasks with       1 threads each  02/19/20 15:58:56 
+ master broadcasting static commons...
+ master broadcasting dynamic commons...
+ master broadcasting cross section data...
+ master completed initialization broadcasts.
+ master set rendezvous nps =     5000000,  work chunks =   169    02/19/20 15:58:56 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  warning.  Energy gain/loss entries in this table normalized by 1
+  warning.  Energy gain/loss entries in this table normalized by 1
+  warning.  Energy gain/loss entries in this table normalized by 1
+  warning.  Energy gain/loss entries in this table normalized by 1
+  warning.   random number stride   152917 exceeded  1583704 times.
+  warning.  tally       34 tfc bin did not pass  1 of 10 statistical checks.
+  warning.  tally       44 tfc bin did not pass  2 of 10 statistical checks.
+ additional error messages on file db_04.o
+
+ ctm =     8647.38   nrn =     1730870249042
+ dump    2 on file db_04.r   nps =     5000000   coll =      62777343731
+ master set rendezvous nps =    10000000,  work chunks =   169    02/19/20 17:16:44 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+
+ ctm =    17208.01   nrn =     3446355410832
+ dump    3 on file db_04.r   nps =    10000000   coll =     125638774367
+ master set rendezvous nps =    15000000,  work chunks =   169    02/19/20 18:26:45 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =    25758.37   nrn =     5162273583811
+ dump    4 on file db_04.r   nps =    15000000   coll =     188513628294
+ master set rendezvous nps =    20000000,  work chunks =   169    02/19/20 19:36:34 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+
+ ctm =    34298.65   nrn =     6874663730675
+ dump    5 on file db_04.r   nps =    20000000   coll =     251294729570
+ master set rendezvous nps =    25000000,  work chunks =   169    02/19/20 20:47:57 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =    42847.18   nrn =     8588021195995
+ dump    6 on file db_04.r   nps =    25000000   coll =     314091049410
+ master set rendezvous nps =    30000000,  work chunks =   169    02/19/20 21:58:16 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =    51360.39   nrn =    10298688727185
+ dump    7 on file db_04.r   nps =    30000000   coll =     376800448126
+ master set rendezvous nps =    35000000,  work chunks =   169    02/19/20 23:07:24 
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =    59905.72   nrn =    12017865641696
+ dump    8 on file db_04.r   nps =    35000000   coll =     439642670857
+ master set rendezvous nps =    40000000,  work chunks =   169    02/20/20 00:16:45 
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+
+ ctm =    68442.65   nrn =    13731700353679
+ dump    9 on file db_04.r   nps =    40000000   coll =     502449392458
+ master set rendezvous nps =    45000000,  work chunks =   169    02/20/20 01:26:17 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+
+ ctm =    76984.39   nrn =    15444201398405
+ dump   10 on file db_04.r   nps =    45000000   coll =     565226693060
+ master set rendezvous nps =    50000000,  work chunks =   169    02/20/20 02:35:41 
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  0 nps =     47608907
+ inum > 20 in ptquar:  inum =   21 key =  1 nps =     47608907
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 2221 2221
+      run terminated when    50000000  particle histories were done.
+
+ =====>       4.11 M histories/hr    (based on wall-clock time in mcrun)
+
+
+
+ ctm =    85564.36   nrn =    17176605075025
+ dump   11 on file db_04.r   nps =    50000000   coll =     628068201472
+ tally data written to file db_04.m
+ mcrun  is done
+
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+18.739u 15.340s 12:10:40.67 0.0%	0+0k 5448+8336io 80pf+0w
+Intel(R) Parallel Studio XE 2019 Update 4 for Linux*
+Copyright (C) 2009-2019 Intel Corporation. All rights reserved.
+rm: cannot remove ‘db_04.E’: No such file or directory

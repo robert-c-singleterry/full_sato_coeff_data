@@ -1,0 +1,29 @@
+data;value in mSv
+Effective Dose Equivalent;339.4352
+Adrenals;216.9128
+Bfo;302.6258
+Bladder;247.1518
+Bone;360.57121
+Brain;409.4856
+Breast;359.66
+Colon;275.96520000000004
+Esophagus;282.1773
+Heart;307.1557
+Hippocampus;374.12199999999996
+Kidneys;250.6786
+Lens;648.3658
+Liver;268.0003
+Lungs;350.1064
+Muscle;403.81802999999996
+Pancreas;217.7647
+Prostate;232.8095
+Retina;475.74080000000004
+Salivary_glands;498.88129999999995
+Skin;792.4403
+Small_intestine;265.7675
+Spleen;281.4492
+Stomach;276.41839999999996
+Testes;468.1305
+Thymus;303.1191
+Thyroid;344.65020000000004
+Trachea;348.366

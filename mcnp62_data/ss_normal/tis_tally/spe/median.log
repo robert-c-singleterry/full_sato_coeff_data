@@ -1,0 +1,520 @@
+-catch_rsh /opt/gridengine/default/spool/compute-3-16/active_jobs/1606274.1/pe_hostfile
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-16
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-7
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-14
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-10
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-2
+compute-3-1
+compute-3-1
+compute-3-1
+compute-3-1
+compute-3-1
+compute-3-1
+compute-3-1
+compute-3-1
+compute-3-1
+compute-3-1
+Intel(R) Parallel Studio XE 2018 Update 4 for Linux*
+Copyright (C) 2009-2018 Intel Corporation. All rights reserved.
+Using SGE job hosts in /opt/gridengine/default/spool/compute-3-16/active_jobs/1606274.1/pe_hostfile
+Killing on compute-3-16 for loop 1
+rm: cannot remove ‘out.out’: No such file or directory
+0 processes were killed/echoed
+Finished processing for compute-3-16
+ 
+Killing on compute-3-7 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-3-7
+ 
+Killing on compute-3-14 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-3-14
+ 
+Killing on compute-3-10 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-3-10
+ 
+Killing on compute-3-2 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-3-2
+ 
+Killing on compute-3-1 for loop 1
+0 processes were killed/echoed
+Finished processing for compute-3-1
+ 
+rm: No match.
+ mcnp     ver=6.mpi, ld=02/26/19  02/10/20 11:39:50                   
+          Code Name & Version = MCNP_6.20, 6.2.0
+          Copyright LANS/LANL/DOE - see output file
+  
+     _/      _/        _/_/_/       _/      _/       _/_/_/         _/_/_/ 
+    _/_/  _/_/      _/             _/_/    _/       _/    _/     _/        
+   _/  _/  _/      _/             _/  _/  _/       _/_/_/       _/_/_/     
+  _/      _/      _/             _/    _/_/       _/           _/    _/    
+ _/      _/        _/_/_/       _/      _/       _/             _/_/       
+  
+  comment.  Physics models enabled.
+ phys:e  1.0000000e+004        $ e-                                   
+  comment.  electron emax > top of valid condensed history tables.
+  comment.  photonuclear turned off. photons not on mode card.
+ comment. using random number generator  1, initial seed = 19073486328125      
+ 
+  comment.  total nubar used if fissionable isotopes are present.
+  comment.  proton   importances have been set equal to 1.
+  comment.  deuteron importances have been set equal to 1.
+  comment.  triton   importances have been set equal to 1.
+  comment.  helion   importances have been set equal to 1.
+  comment.  alpha    importances have been set equal to 1.
+  comment.  energy bin limits greater than particle cutoff for tally       14
+  comment.  energy bin limits greater than particle cutoff for tally       24
+  warning.     1 energy bins of tally      901 are below energy cutoff.
+  comment.  energy bin limits greater than particle cutoff for tally       34
+  comment.  energy bin limits greater than particle cutoff for tally       44
+  comment.  energy bin limits greater than particle cutoff for tally       54
+  comment.  energy bin limits greater than particle cutoff for tally       64
+  warning.  use models for the following missing data tables:
+   1001.  o
+   6012.  o
+   7014.  o
+   8016.  o
+  13027.  o
+   1001.  r
+   6012.  r
+   7014.  r
+   8016.  r
+  13027.  r
+   1001.  s
+   6012.  s
+   7014.  s
+   8016.  s
+  13027.  s
+   1001.  a
+   6012.  a
+   7014.  a
+   8016.  a
+  13027.  a
+  warning.    1 materials had unnormalized fractions. print table 40.
+ imcn   is done
+
+  warning.  proton minimum energy =  1.00000E-02 is below table   6012.70h
+  warning.  proton minimum energy =  1.00000E-02 is below table   7014.70h
+  warning.  proton minimum energy =  1.00000E-02 is below table   8016.70h
+  warning.  proton minimum energy =  1.00000E-02 is below table  13027.70h
+
+ ctm =        0.00   nrn =                 0
+ dump    1 on file median.r   nps =           0   coll =                0
+ xact   is done
+
+ cp0 =   0.02
+ master starting     169 MPI slave tasks with       1 threads each  02/10/20 11:39:51 
+ master broadcasting static commons...
+ master broadcasting dynamic commons...
+ master broadcasting cross section data...
+ master completed initialization broadcasts.
+ master set rendezvous nps =   100000000,  work chunks =   169    02/10/20 11:39:51 
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  bbkak2 d+n : ida,idb= 1111 1111
+  warning.   random number stride   152917 exceeded   567938 times.
+  warning.     6 of   7 tallies had bins with large relative errors.
+
+ ctm =     2124.38   nrn =     1179259966712
+ dump    2 on file median.r   nps =   100000000   coll =      54223098300
+ master set rendezvous nps =   200000000,  work chunks =   169    02/10/20 11:55:19 
+  bbkak2 d+n : ida,idb= 1111 1111
+  warning.   random number stride   152917 exceeded  1137057 times.
+  warning.  tally       24 tfc bin did not pass  1 of 10 statistical checks.
+  warning.  tally       34 tfc bin did not pass  1 of 10 statistical checks.
+  warning.     2 of   7 tallies did not pass all 10 statistical checks.
+  warning.     6 of   7 tallies had bins with large relative errors.
+
+ ctm =     4248.82   nrn =     2358743586619
+ dump    3 on file median.r   nps =   200000000   coll =     108453511889
+ master set rendezvous nps =   300000000,  work chunks =   169    02/10/20 12:10:44 
+  warning.   random number stride   152917 exceeded  1705838 times.
+  warning.  tally       24 tfc bin did not pass  1 of 10 statistical checks.
+  warning.     1 of   7 tallies did not pass all 10 statistical checks.
+  warning.     6 of   7 tallies had bins with large relative errors.
+
+ ctm =     6372.99   nrn =     3538179788611
+ dump    4 on file median.r   nps =   300000000   coll =     162680369086
+ master set rendezvous nps =   400000000,  work chunks =   169    02/10/20 12:26:07 
+  bbkak2 d+n : ida,idb= 1111 1111
+  warning.   random number stride   152917 exceeded  2276037 times.
+  warning.  tally       24 tfc bin did not pass  1 of 10 statistical checks.
+ additional error messages on file median.o
+
+ ctm =     8497.55   nrn =     4717799942639
+ dump    5 on file median.r   nps =   400000000   coll =     216915554599
+ master set rendezvous nps =   500000000,  work chunks =   169    02/10/20 12:41:32 
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =    10621.70   nrn =     5897195736863
+ dump    6 on file median.r   nps =   500000000   coll =     271140827616
+ master set rendezvous nps =   600000000,  work chunks =   169    02/10/20 12:56:55 
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =    12745.97   nrn =     7076655470688
+ dump    7 on file median.r   nps =   600000000   coll =     325370281574
+ master set rendezvous nps =   700000000,  work chunks =   169    02/10/20 13:12:16 
+
+ ctm =    14871.97   nrn =     8259116440711
+ dump    8 on file median.r   nps =   700000000   coll =     379597095969
+ master set rendezvous nps =   800000000,  work chunks =   169    02/10/20 13:27:44 
+  bbkak2 d+n : ida,idb= 1111 1111
+
+ ctm =    16995.88   nrn =     9438273198102
+ dump    9 on file median.r   nps =   800000000   coll =     433813955400
+ master set rendezvous nps =   900000000,  work chunks =   169    02/10/20 13:43:06 
+
+ ctm =    19131.30   nrn =    10636515120214
+ dump   10 on file median.r   nps =   900000000   coll =     488037512700
+ master set rendezvous nps =  1000000000,  work chunks =   169    02/10/20 14:06:56 
+  bbkak2 d+n : ida,idb= 2221 2221
+  bbkak2 d+n : ida,idb= 1111 1111
+      run terminated when  1000000000  particle histories were done.
+
+ =====>     369.30 M histories/hr    (based on wall-clock time in mcrun)
+
+
+
+ ctm =    21255.37   nrn =    11815851570948
+ dump   11 on file median.r   nps =  1000000000   coll =     542262072655
+ tally data written to file median.m
+ mcrun  is done
+
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (525): IEEE_DIVIDE_BY_ZERO is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (526): IEEE_INVALID is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+forrtl: warning (528): IEEE_UNDERFLOW is signaling
+1.067u 0.908s 2:42:30.91 0.0%	0+0k 0+208io 0pf+0w
+Intel(R) Parallel Studio XE 2019 Update 4 for Linux*
+Copyright (C) 2009-2019 Intel Corporation. All rights reserved.
+rm: cannot remove ‘median.E’: No such file or directory
+rm: cannot remove ‘median.GyE’: No such file or directory

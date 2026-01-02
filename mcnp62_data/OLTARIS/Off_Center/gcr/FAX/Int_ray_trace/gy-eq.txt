@@ -1,0 +1,7 @@
+Organ	Total	per day	per year	Unit
+Lens	6.464E-02	6.464E-02	2.359E+01	cGy-eq
+Skin	6.496E-02	6.496E-02	2.371E+01	cGy-eq
+BFO	6.130E-02	6.130E-02	2.237E+01	cGy-eq
+Heart	6.095E-02	6.095E-02	2.225E+01	cGy-eq
+CNS	3.346E-02	3.346E-02	1.221E+01	cGy
+CNS (Z>10)	1.153E-03	1.153E-03	4.209E-01	cGy

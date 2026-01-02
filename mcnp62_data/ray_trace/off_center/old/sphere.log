@@ -1,0 +1,33 @@
+ Input file : sphere.dat
+ Output file: sphere.out
+ DCA file: gd_1002_rays.dat
+Finished ray
+ Input file : sphere.dat
+ Ray Input file : sphere.out
+ Output file: sphere.xml
+ DCA file: gd_1002_rays.dat
+ Info file: info.dat
+Finished thickness_create
+ Input file: sphere.out
+ Output file: sphere.thkdist
+ Number of rays:         1002
+Finished thickness_distribution
+ Input file : sphere.dat
+ Thickness file: sphere.out
+ Output file: sphere.rt
+ DCA file : gd_1002_rays.dat
+ Reading the DCA File: gd_1002_rays.dat
+ Reading the Input File: sphere.dat
+ Reading the Thickness File: sphere.out
+ Writing the Output File: sphere.rt
+Finished rt_create
+ Output file: sphere.out
+ Output file: sphere.bom
+ Reading the Thickness File: sphere.out
+ Writing the Output File: sphere.bom
+Finished bom_create
+ Input file : sphere.dat
+ Thick file : sphere.out
+ Output file: sphere.thk
+ DCA file   : gd_1002_rays.dat
+Wrote sphere.thk - no size data available

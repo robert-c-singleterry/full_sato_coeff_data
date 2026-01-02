@@ -1,0 +1,7 @@
+0 0 3.91286             ! Point of Interest
+sphere                  ! Geometry
+1			! Number of materials and thicknesses inside to outside
+4.0			! Inside Radius (meters)
+10                      ! Thickness of material (g/cm^2)
+aluminum		! OLTARIS material
+2.7			! Bulk Density (g/cm^3)
